@@ -11,7 +11,15 @@ The new Watson Conversation Slots feature allows the developer to create a compl
 Cognitive
 
 # Introduction
-
+For those already familiar with the Watson Conversation service, you can create complex dialogs with
+branching logic in order to guide the user through a conversation. One use case it to gather information to
+fill out a form, create a profile, or create an order. This process used to be a bit cumbersome, as the number
+of fields that are required increases, the number of dialog nodes increases, with branching, resets, and short-
+circuits adding to the complexity.
+The new Conversation Slots feature makes reduces this complexity, and speeds up developer time. The number of
+dialog nodes required to fill out a form, profile, or order can often be reduced to a single node. In this journey
+we use the example of ordering a pizza with a chatbot. The single node required for the order demonstrates both required and optional slots, as well as handlers for input that is not designated with a slot. Have a look at this
+helpful feature and discover ways to improve your Watson Conversation dialogs.
 
 
 # Author
@@ -24,7 +32,7 @@ https://github.com/IBM/watson-conversation-slots-intro
 N/A
 
 # Video
-4
+
 
 # Overview
 
