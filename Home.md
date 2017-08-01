@@ -37,8 +37,13 @@ https://youtu.be/6QlAnqSiWvo
 
 # Overview
 
+In this developer journey, we'll create a simple chatbot with node.js and Watson conversation. There will be only a thin application layer which provides the bare bones of a basic chatbot, with all of the logic pushed into Watson 
+Conversation thanks to the new Slots feature. The chatbot will take a pizza order, filling in Slots for the various information required. A similar approach could be used for a user profile or other online form.
 
 When the reader has completed this journey, they will understand how to:
+* Create a simple chatbot using node.js and Watson Conversation
+* Use Watson Conversation Slots to fill out required data 
+* Use Conversation Slots handlers to take care of conversation flow that does not fit into slots
 
 # Flow
 
