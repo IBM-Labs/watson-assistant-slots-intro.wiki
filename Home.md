@@ -47,15 +47,22 @@ When the reader has completed this journey, they will understand how to:
 
 # Flow
 
+![](https://github.com/IBM/watson-conversation-slots-intro/blob/master/doc/source/images/slotsFlow.png)
+
+1. User Sends dialog to Cloud based node.js application
+2. Application interacts with Watson Conversation and uses Slots
+3. Replies from Watson Conversation are returned to user via Application.
 
 # Included Components
 * [IBM Watson Conversation](https://www.ibm.com/watson/services/conversation): 
 
 # Featured Technologies
+* [Cognigive](https://developer.ibm.com/watson/) Watson is a cognitive technology that can think like a human.
+* [Node.js](https://nodejs.org/en/) An asynchronous event driven JavaScript runtime, designed to build scalable applications.
 
 
 # Links
-
+*[Building a Dialog with Watson Conversation](https://console.bluemix.net/docs/services/conversation/dialog-build.html#dialog-build) Documentation detailing how to build a conversation dialog, including the use of Slots.
 
 # Blog
 
