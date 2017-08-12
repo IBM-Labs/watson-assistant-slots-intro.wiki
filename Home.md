@@ -54,12 +54,13 @@ When the reader has completed this journey, they will understand how to:
 3. Replies from Watson Conversation are returned to user via Application.
 
 # Included Components
-* [IBM Watson Conversation](https://www.ibm.com/watson/services/conversation): 
+* Watson Conversation: Create a chatbot with a program that conducts a conversation via auditory or textual methods.
+* Cloud Foundry: Build, deploy, and run applications on an open source cloud platform.
 
 # Featured Technologies
-* [Cognigive](https://developer.ibm.com/watson/) Watson is a cognitive technology that can think like a human.
+* [Cognitive](https://developer.ibm.com/watson/) Watson is a cognitive technology that can think like a human.
 * [Node.js](https://nodejs.org/en/) An asynchronous event driven JavaScript runtime, designed to build scalable applications.
-
+* Platform as a Service: A platform for Cloud services making it easy to develop, deploy, and manage applications by abstracting the complexity of maintaining the infrastructure required to carry out these activities.
 
 # Links
 * [Building a Dialog with Watson Conversation](https://console.bluemix.net/docs/services/conversation/dialog-build.html#dialog-build) Documentation detailing how to build a conversation dialog, including the use of Slots.
