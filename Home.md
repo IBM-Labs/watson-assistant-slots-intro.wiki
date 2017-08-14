@@ -79,6 +79,6 @@ And here’s the same logic with slots:
 
 ![](https://github.com/IBM/watson-conversation-slots-intro/raw/master/doc/source/images/pizzaNewWay.png)
 
-Yes, that’s right. It can all be done in a single node!. Visit the [github repo for watson-conversation-slots-intro)(https://github.com/IBM/watson-conversation-slots-intro) for some code and discussion of this nifty new feature.
+Yes, that’s right. It can all be done in a single node!. Visit the [github repo for watson-conversation-slots-intro](https://github.com/IBM/watson-conversation-slots-intro) for some code and discussion of this nifty new feature.
 
 
