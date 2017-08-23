@@ -64,6 +64,8 @@ When the reader has completed this journey, they will understand how to:
 
 # Links
 * [Building a Dialog with Watson Conversation](https://console.bluemix.net/docs/services/conversation/dialog-build.html#dialog-build) Documentation detailing how to build a conversation dialog, including the use of Slots.
+* [Make a Sophisticated Chatbot with slots](https://developer.ibm.com/tv/slots-make-sophisticated-watson-chatbots/) Video showing another take on building a chatbot with slots.
+* [Using Slots](http://heidloff.net/article/conversation-watson-slots) Blog post about slots.
 
 # Blog
 
